@@ -10,7 +10,7 @@ Proposal for chapters
 1. Object paradigm
 1. Variable
 1. Message syntax detailed
-## Part III - Cord Organisation
+## Part III - Code Organisation
 1. Class categories.
 1. Method versions
 1. Changesets. Change sorter. Code packages. Installed packages tool.
