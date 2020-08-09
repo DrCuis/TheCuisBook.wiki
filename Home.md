@@ -2,9 +2,9 @@
 Proposal for chapters
 ## Part I - The basis of Cuis-Smalltalk
 1. Getting started
-1. Space Invader – Part One
+1. Space Invaders – Part One
 1. Cuis-Smalltalk syntax 
-1. Space Invader – Part Two
+1. Space Invaders – Part Two
 1. Cuising with Style
 ## Part II - Language Elements
 1. Object paradigm
