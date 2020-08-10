@@ -104,7 +104,7 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. Elements of a game
 
 
-#Chapter 2
+# Chapter 2
 
 ## Smalltalk Concepts
 1. Classes, Messages, Methods.
