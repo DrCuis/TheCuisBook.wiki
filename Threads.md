@@ -40,7 +40,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 
 ## Tools
 - Workspace and Transcript. Evaluation of expressions.
-- Browsers
+- Browsers. Class and method categories. Exploring a class (definition, comment, instance methods, class methods, protocol, hierarchy). Searching implementers, senders.
 - Inspector
 - Debugger
 - Object Explorer
