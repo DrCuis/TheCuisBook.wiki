@@ -3,7 +3,7 @@ Not sure about book sections. Maybe this structure is for the whole book, or may
 
 # Threads to be developed along the book
 
-##Preface
+## Preface
 Should not tell too much about philosophy or history! Tell about general objectives of Cuis, and this book. Structure of the book. Introduce Spacewar!
 
 ## Smalltalk Concepts. Paradigm.
