@@ -1,6 +1,7 @@
 # Examples of a couple of chapters
 
-The text for each chapter should interwine content for each thread in a meaningful narrative. A possible sketch of the contents of a chapter.
+Please see the Threads page first, where we are collecting the topics we want to cover.
+The text for each chapter should interwine content for each thread in a meaningful narrative. A possible sketch of the contents of a some chapters.
 
 # Chapter 1
 
