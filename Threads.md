@@ -9,7 +9,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 ## Smalltalk Concepts. Paradigm.
 - Philosophy (abridged)
 - History (abridged)
-- Smalltalk concepts (maybe split in several parts over several chapters)
+- Smalltalk concepts (maybe split in several parts over several chapters. Start only with instances. Classes later)
 - Design Principles Behind Morphic
 - Design Principles Behind Smalltalk
 - History. More detailed.
@@ -52,7 +52,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Process List. CPUWatcher.
 - Emergency Evaluator
 
-## Smalltalk programming language & concepts
+## Smalltalk programming language elements
 - Syntax. Examples.
 - Syntax. Basic control flow.
 - Variables
