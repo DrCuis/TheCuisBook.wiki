@@ -8,7 +8,7 @@ The text for each chapter should interwine content for each thread in a meaningf
 
 
 # Chapter 1
-## Smalltalk Concepts
+## Smalltalk Design
 1. [new] Philosophy (abridged). History (abridged). Objectives and general attitude of Smalltalk.
 
 ## Environment
@@ -35,9 +35,9 @@ The text for each chapter should interwine content for each thread in a meaningf
 
 
 # Chapter 2
-## Smalltalk Concepts
-1. [new] Instances. Messages. Methods
-1. [new] Message send. Expression evaluation.
+## Smalltalk Design
+1. [new] Concepts: Instances. Messages. Methods
+1. [new] Concepts: Message send. Expression evaluation.
 
 ## Environment
 1. [GS] SystemWindows. Text editor menus. Keyboard shortcuts.
