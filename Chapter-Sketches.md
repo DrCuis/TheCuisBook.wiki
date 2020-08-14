@@ -9,7 +9,7 @@ The text for each chapter should interwine content for each thread in a meaningf
 
 # Chapter 1
 ## Smalltalk Concepts
-1. [new] Philosophy (abridged). History (abridged) Some description of the objectives and general attitude of Smalltalk.
+1. [new] Philosophy (abridged). History (abridged). Objectives and general attitude of Smalltalk.
 
 ## Environment
 1. [GS] Installing and starting Cuis
@@ -17,19 +17,20 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. [GS] SystemWindows
 
 ## Class Library
-1. [GS] String basic examples. Without talking about classes!
-1. [GS] Number basic examples. Without talking about classes!
-1. [GS] Transcript. Basic protocol. Informal.
+1. [GS] String basics 
+1. [GS] Number basics
+1. [GS] Transcript basics.
 
 ## Tools
-1. [GS] Transcript and Workspace
+1. [GS] Workspace and Transcript.
 1. [GS] Evaluation of Smalltalk expressions
 
-## Language
-1. [GS] Numeric literals. Binary messages. Informal presentation.
+## Language elements
+1. [GS] Numeric literals.
+1. [GS] Syntax examples: binary messages
 
 ## Spacewar!
-1. [new] Describe a bit the game and its significance
+1. [new] Description and significance
 1. [new] Elements of a game
 
 
