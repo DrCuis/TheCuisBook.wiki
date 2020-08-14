@@ -48,7 +48,7 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. [GS] Transcript. Binary, Unary, Keyword message examples. Basic protocol. Informal.
 
 ## Tools
-1. [GS] Browser. Basic
+1. [GS] Browser. Class and method categories. Exploring a class: definition, comment, instance methods
 
 ## Language
 1. [GS] Binary messages
@@ -56,33 +56,35 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. [GS] Keyword messages
 
 ## Spacewar!
-1. [new] Models
+1. [new] Models (design)
 
 
 # Chapter 3
-## Smalltalk Concepts
-1. [new] Classes, Instance and Class Methods.
-1. [new] Message send. Expression evaluation.
+## Smalltalk Design
+1. [new] Concepts: Classes, Instance and Class Methods. (already in chap 2)
+1. [new] Concepts: Message send. Expression evaluation. (already in chap 2)
 
 ## Environment
 1. [new] Taskbar
 
 ## Class Library
-1. stuff
+1. [GS] Numerics (bases, representations)
+1. [GS] String
+1. [GS] Collection basics
 
 ## Tools
-1. [new] Browsers. Different browsers. More detailed description.
+1. [GS] Browsers. Exploring a class: class methods, protocol, hierarchy.
 
 ## Language
 1. [GS] Classes.
 
 ## Spacewar!
-1. stuff
+1. Models
 
 
 # Chapter 4
-## Smalltalk Concepts
-1. [new] Reserved word == Pseudovariables
+## Smalltalk Design
+1. [new] Concepts: pseudovariables
 
 ## Environment
 1. [new] Basic morphs. Halos
@@ -101,28 +103,28 @@ The text for each chapter should interwine content for each thread in a meaningf
 
 
 # Chapter 5
-## Smalltalk Concepts
-1. stuff
+## Smalltalk Design
+1. Morphic concept
 
 ## Environment
-1. [new] Focus. Events. Event handling.
+1. [new] Basic morphs. Halos (inspect morph, restart drawing)
 
 ## Class Library
-1. stuff
+1. Morphic
 
 ## Tools
-1. [new] Debugger
+1. [new] Browser. Searching: class
 
 ## Language
 1. [new] Precedence
 
 ## Spacewar!
-1. stuff
+1. Graphics
 
 
 
 # Chapter X
-## Smalltalk Concepts
+## Smalltalk Design
 1. stuff
 ## Environment
 1. stuff
