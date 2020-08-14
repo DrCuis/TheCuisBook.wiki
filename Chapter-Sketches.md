@@ -73,13 +73,13 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. [GS] Collection basics
 
 ## Tools
-1. [GS] Browsers. Exploring a class: class methods, protocol, hierarchy.
+1. [GS] Browsers. Exploring a class: class methods, protocol, hierarchy. Writing code: class.
 
 ## Language
 1. [GS] Classes.
 
 ## Spacewar!
-1. Models
+1. Models (class definition)
 
 
 # Chapter 4
@@ -93,13 +93,13 @@ The text for each chapter should interwine content for each thread in a meaningf
 1. [new] Boolean. True. False. true. false. Control flow as messages.
 
 ## Tools
-1. [new] Inspector
+1. [new] Browser. Writing code: method.
 
 ## Language
 1. [GS] Control flow as messages
 
 ## Spacewar!
-1. stuff
+1. Models (behavior)
 
 
 # Chapter 5
