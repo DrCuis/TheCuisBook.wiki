@@ -9,6 +9,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 ## Smalltalk Concepts. Paradigm.
 - Philosophy (abridged)
 - History (abridged)
+- Objectives and general attitude of Smalltalk.
 - Smalltalk concepts (maybe split in several parts over several chapters. Start only with instances. Classes later)
 - Design Principles Behind Morphic
 - Design Principles Behind Smalltalk
@@ -17,14 +18,18 @@ Should not tell too much about philosophy or history! Tell about general objecti
 ## Environment. Morphic. (HowTo for beginners. Guide the user through the navigation of the system)
 - Installing and starting Cuis
 - World Menu. Text editor Menus.
+- Preferences
 - SystemWindows
 - Taskbar
 - Basic Morphs. Halos.
 - Focus. Events. Event handling.
 - More advanced topics. VM. Portability. Image and code files.
 
-## Cuis Smalltalk class library (kernel image, optional packages). Include interesting, instructive, fun examples. Point to the code!
+## Class library 
+(kernel image, optional packages). Include interesting, instructive, fun examples. Point to the code!)
+- String basics (Examples. No classes!)
 - Number basics
+- Transcript basics. (basic protocol, informal)
 - String
 - Boolean
 - Collection basics
@@ -52,8 +57,9 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Process List. CPUWatcher.
 - Emergency Evaluator
 
-## Smalltalk programming language elements
-- Syntax. Examples.
+## Language elements
+- Numeric literals
+- Syntax examples: unary, binary, keyword messages.
 - Syntax. Basic control flow.
 - Variables
 - Binary messages
@@ -69,6 +75,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Model - View decoupling in Morphic
 
 ## Spacewar! Development of a game
+- Description and significance
 - Elements of a game
 - Models
 - Graphics
