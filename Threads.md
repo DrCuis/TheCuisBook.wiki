@@ -6,18 +6,19 @@ Not sure about book sections. Maybe this structure is for the whole book, or may
 ## Preface
 Should not tell too much about philosophy or history! Tell about general objectives of Cuis, and this book. Structure of the book. Introduce Spacewar!
 
-## Smalltalk Concepts. Paradigm.
+## Smalltalk Design.
 - Philosophy (abridged)
 - History (abridged)
 - Objectives and general attitude of Smalltalk.
-- Smalltalk concepts (maybe split in several parts over several chapters. Start only with instances. Classes later)
-- Design Principles Behind Morphic
-- Design Principles Behind Smalltalk
+- Concepts: instances, messages, methods, messages send, expression evaluation
+- Morphic concept
 - History. More detailed.
 
-## Environment. Morphic. (HowTo for beginners. Guide the user through the navigation of the system)
+## Environment. 
+Morphic. (HowTo for beginners. Guide the user through the navigation of the system)
 - Installing and starting Cuis
 - World Menu. Text editor Menus.
+- Keyboard shortcuts
 - Preferences
 - SystemWindows
 - Taskbar
