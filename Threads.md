@@ -10,7 +10,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Philosophy (abridged)
 - History (abridged)
 - Objectives and general attitude of Smalltalk.
-- Concepts: instances, messages, methods, messages send, expression evaluation
+- Concepts: instances, messages, methods, messages send, expression evaluation, pseudovariables
 - Morphic concept
 - History. More detailed.
 
@@ -35,7 +35,7 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Boolean
 - Collection basics
 - Numerics (bases, representations)
-- Collection advaced topics
+- Collection advanced topics
 - Process. Processor. Priorities.
 - Morphic
 - MorphicWindows. Models and Views.
@@ -68,7 +68,7 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Keyword messages. Control flow is messages!
 - Precedence
 - Pseudo variables (maybe move upwards)
-- Class categories. Method Cagegories.
+- Class categories. Method Cagegories. (Does it belong to this thread? For me this is the tools (browser) thread. _Hilaire_)
 - Code Packages.
 - ChangeSets.
 - Serialization
