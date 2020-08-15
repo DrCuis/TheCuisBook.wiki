@@ -36,6 +36,7 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Collection basics
 - Numerics (bases, representations)
 - Collection advanced topics
+- Events
 - Process. Processor. Priorities.
 - Morphic
 - MorphicWindows. Models and Views.
