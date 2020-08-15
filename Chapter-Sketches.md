@@ -2,6 +2,9 @@
 
 Please see the Threads page first, where we are collecting the topics we want to cover.
 The text for each chapter should interwine content for each thread in a meaningful narrative. A possible sketch of the contents of a some chapters.
+Chapters from former book draft:
+-[GS]: Getting Started
+-[CSS]: Cuis-Smalltalk Syntax
 
 # Preface
 [new]
@@ -37,7 +40,7 @@ The text for each chapter should interwine content for each thread in a meaningf
 # Chapter 2
 ## Smalltalk Design
 1. [new] Concepts: Instances. Messages. Methods
-1. [new] Concepts: Message send. Expression evaluation.
+1. [CSS] Concepts: Message send. Expression evaluation.
 
 ## Environment
 1. [GS] SystemWindows. Text editor menus. Keyboard shortcuts.
@@ -84,22 +87,23 @@ The text for each chapter should interwine content for each thread in a meaningf
 
 # Chapter 4
 ## Smalltalk Design
-1. [new] Concepts: pseudovariables
+1. [CSS] Concepts: pseudovariables
 
 ## Environment
 1. [new] Basic morphs. Halos
 
 ## Class Library
-1. [new] Boolean. True. False. true. false. Control flow as messages.
+1. [CSS] Boolean. True. False. true. false. 
+1. [CSS] Control flow as messages.
 
 ## Tools
 1. [new] Browser. Writing code: method.
 
 ## Language
-1. [GS] Control flow as messages
+1. [CSS] Control flow as messages
 
 ## Spacewar!
-1. Models (behavior)
+1. Models (behaviors with control flow)
 
 
 # Chapter 5
@@ -121,7 +125,45 @@ The text for each chapter should interwine content for each thread in a meaningf
 ## Spacewar!
 1. Graphics
 
+# Chapter 6
+## Smalltalk Design
+1. stuff?
 
+## Environment
+1. [new] Focus. Events. Event handling.
+
+## Class Library
+1. [GS, new] Collection advanced topics
+1. [new] MorphicWindows. Models and Views.
+
+## Tools
+1. [new] Inspector
+1. [new] Object Explorer
+
+## Language
+1. [new] Model - View decoupling in Morphic
+## Spacewar!
+1. [new] Model & view
+
+
+# Chapter 7
+## Smalltalk Design
+1. stuff?
+
+## Environment
+1. [new] Focus. Events. Event handling.
+
+## Class Library
+1. [new] Events
+
+## Tools
+1. [new] Debugger. Restart. Step: into, over, through.
+
+## Language
+1. [new] sruff?
+
+## Spacewar!
+1. [new] simulation
 
 # Chapter X
 ## Smalltalk Design
