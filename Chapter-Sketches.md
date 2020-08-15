@@ -137,8 +137,6 @@ Chapters from former book draft:
 1. [new] MorphicWindows. Models and Views.
 
 ## Tools
-1. [new] Inspector
-1. [new] Object Explorer
 
 ## Language
 1. [new] Model - View decoupling in Morphic
@@ -160,10 +158,53 @@ Chapters from former book draft:
 1. [new] Debugger. Restart. Step: into, over, through.
 
 ## Language
-1. [new] sruff?
+1. [new] stuff?
 
 ## Spacewar!
 1. [new] simulation
+
+
+# Chapter 8
+## Smalltalk Design
+1. stuff
+
+## Environment
+1. stuff
+
+## Class Library
+1. [new] Processor. Priorities.
+
+## Tools
+1. [new] Process List. CPUWatcher.
+
+## Language
+1. [new] Code Packages
+
+## Spacewar!
+1. [new] Interaction
+
+
+# Chapter 9
+## Smalltalk Design
+1. stuff
+
+## Environment
+1. stuff
+
+## Class Library
+1. stuff
+
+## Tools
+1. [new] Message List
+1. [new] Inspector
+1. [new] Object Explorer
+
+## Language
+1. [new] ChangeSets
+
+## Spacewar!
+1. [new] Control
+
 
 # Chapter X
 ## Smalltalk Design
