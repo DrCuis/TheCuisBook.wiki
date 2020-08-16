@@ -6,7 +6,7 @@ Not sure about book sections. Maybe this structure is for the whole book, or may
 ## Preface
 Should not tell too much about philosophy or history! Tell about general objectives of Cuis, and this book. Structure of the book. Introduce Spacewar!
 
-## Smalltalk Design.
+## Smalltalk Design and Ideas.
 - Philosophy (abridged)
 - History (abridged)
 - Objectives and general attitude of Smalltalk.
@@ -69,7 +69,7 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Keyword messages. Control flow is messages!
 - Precedence
 - Pseudo variables (maybe move upwards)
-- Class categories. Method Cagegories. (Does it belong to this thread? For me this is the tools (browser) thread. _Hilaire_)
+- Class categories. Method Cagegories. (Does it belong to this thread? For me this is the tools (browser) thread. _Hilaire_ . I believe it belongs in both. Class and method categories are specified in code files. If we say code files hold code, then they are part of the code, and the language. _Juan_ )
 - Code Packages.
 - ChangeSets.
 - Serialization
