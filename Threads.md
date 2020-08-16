@@ -8,11 +8,11 @@ Should not tell too much about philosophy or history! Tell about general objecti
 
 ## Smalltalk Design and Ideas.
 - Philosophy (abridged) What do we mean by 'programming'? What is code? What does it mean to reuse knowledge built by others? Make paralells with the sciences, engineering and arts.
-- History (abridged)
+- History (abridged) The Dynabook as a new medium. Is Smalltalk-80 a Dynabook? Smalltalk-80 today.
 - Objectives and general attitude of Smalltalk.
 - Concepts: instances, messages, methods, messages send, expression evaluation, pseudovariables
-- Morphic concept
-- History. More detailed.
+- Morphic. What is a user interface? How should a UI be built if it is to follow the Smalltalk strategies?
+- History. More detailed. Smalltalk @ Xerox. Commercial Smalltalks. Squeak and Open Source Smalltalks.
 
 ## Environment. 
 Morphic. (HowTo for beginners. Guide the user through the navigation of the system)
