@@ -7,7 +7,7 @@ Not sure about book sections. Maybe this structure is for the whole book, or may
 Should not tell too much about philosophy or history! Tell about general objectives of Cuis, and this book. Structure of the book. Introduce Spacewar!
 
 ## Smalltalk Design and Ideas.
-- Philosophy (abridged)
+- Philosophy (abridged) What do we mean by 'programming'? What is code? What does it mean to reuse knowledge built by others? Make paralells with the sciences, engineering and arts.
 - History (abridged)
 - Objectives and general attitude of Smalltalk.
 - Concepts: instances, messages, methods, messages send, expression evaluation, pseudovariables
