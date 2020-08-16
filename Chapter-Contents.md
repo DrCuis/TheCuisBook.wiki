@@ -1,4 +1,4 @@
-# Parts of each Thread to be covered in each Chapter
+# Items from each Thread to be covered in each Chapter
 
 Please see the Threads page first, where we are collecting all the topics we want to cover.
 The text for each chapter should interwine content for each thread in a meaningful narrative. A possible sketch of the contents of a some chapters.
