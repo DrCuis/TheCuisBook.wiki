@@ -24,10 +24,10 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Installing and starting Cuis
 - World Menu. Text editor Menus.
 - Keyboard shortcuts
-- Preferences
+- Preferences. Font sizes. TrueType fonts.
 - SystemWindows
 - Taskbar
-- Basic Morphs. Halos.
+- Basic Morphs. Halos. Clipboard. Morphs in clipboard. Morphs in text. References to morphs in Workspaces.
 - Focus. Events. Event handling.
 - More advanced topics. VM. Portability. Image and code files.
 
