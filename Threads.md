@@ -10,7 +10,12 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Philosophy (abridged) What do we mean by 'programming'? What is code? What does it mean to reuse knowledge built by others? Make paralells with the sciences, engineering and arts.
 - History (abridged) The Dynabook as a new medium. Is Smalltalk-80 a Dynabook? Smalltalk-80 today.
 - Objectives and general attitude of Smalltalk.
-- Concepts: instances, messages, methods, messages send, expression evaluation, pseudovariables
+- Fundamental Concepts: instances, messages, methods, messages send, expression evaluation.
+- Smalltalk-80 specifics. classes. sends wait for return values. async processes, separate images.
+- Smalltalk-80 specifics. Pseudovariables. Symbols Immutable and regular objects. Variable name scoping.
+- Smalltalk-80 specifics. References. Garbage collection.
+- Smalltalk-80 specifics. Closures. Trivial, clean closures. Closures with (hidden) state.
+- Smalltalk-80 specifics. References. Garbage collection. Weak references. Ephemerons.
 - Morphic. What is a user interface? How should a UI be built if it is to follow the Smalltalk strategies?
 - History. More detailed. Smalltalk @ Xerox. Commercial Smalltalks. Squeak and Open Source Smalltalks.
 
