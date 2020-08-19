@@ -41,10 +41,10 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Collection basics
 - Numerics (bases, representations)
 - Collection advanced topics
-- Events
-- Process. Processor. Priorities.
 - Morphic
 - MorphicWindows. Models and Views.
+- Events
+- Process. Processor. Priorities.
 - Sound
 - Additional packages in the main repo (in detail!)
 - Additional packages in the organization (in detail!)
