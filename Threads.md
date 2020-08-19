@@ -82,6 +82,7 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Serialization
 - Multithreading. Access protection.
 - Model - View decoupling in Morphic
+- Primitives. Numbered and Named. VM plugins. FFI.
 
 ## Spacewar! Development of a game
 - Description and significance
