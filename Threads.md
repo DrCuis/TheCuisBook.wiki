@@ -17,6 +17,7 @@ Should not tell too much about philosophy or history! Tell about general objecti
 - Smalltalk-80 specifics. Closures. Trivial, clean closures. Closures with (hidden) state.
 - Smalltalk-80 specifics. References. Garbage collection. Weak references. Ephemerons.
 - Morphic. What is a user interface? How should a UI be built if it is to follow the Smalltalk strategies?
+- The VM. Boundary of the Smalltalk world, and connection with the hardware and OS.
 - History. More detailed. Smalltalk @ Xerox. Commercial Smalltalks. Squeak and Open Source Smalltalks.
 - Future. What Smalltalk wants to be and hasn't reached yet. Current challenges: technical, short term; philosophycal, long term.
 
