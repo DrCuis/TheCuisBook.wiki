@@ -61,8 +61,9 @@ Morphic. (HowTo for beginners. Guide the user through the navigation of the syst
 - Message List
 - Reference Explorer
 - Change Sorter
-- File List. Changes List. File Browser.
-- Installed Packages
+- File List. Changeset files. Changes List. File Browser.
+- Installed Packages. Package files.
+- Save the image or don't save the image? Managing source code.
 - Process List. CPUWatcher.
 - Emergency Evaluator
 
