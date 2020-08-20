@@ -10,7 +10,7 @@ Chapters from former book draft:
 [new]
 
 
-# Chapter 1
+# Chapter 1 - Smalltalk Philosophy
 ## Smalltalk Design
 1. [new] Philosophy (abridged). History (abridged). Objectives and general attitude of Smalltalk.
 
@@ -37,7 +37,7 @@ Chapters from former book draft:
 1. [new] Elements of a game
 
 
-# Chapter 2
+# Chapter 2 - The Message Way Of Life 
 ## Smalltalk Design
 1. [new] Concepts: Instances. Messages. Methods
 1. [CSS] Concepts: Message send. Expression evaluation.
@@ -62,7 +62,7 @@ Chapters from former book draft:
 1. [new] Models (design)
 
 
-# Chapter 3
+# Chapter 3 - Classes
 ## Smalltalk Design
 1. [new] Concepts: Classes, Instance and Class Methods. (already in chap 2)
 1. [new] Concepts: Message send. Expression evaluation. (already in chap 2)
@@ -85,7 +85,7 @@ Chapters from former book draft:
 1. Models (class definition)
 
 
-# Chapter 4
+# Chapter 4 - Control Flow Messaging
 ## Smalltalk Design
 1. [CSS] Concepts: pseudovariables
 
@@ -106,7 +106,7 @@ Chapters from former book draft:
 1. Models (behaviors with control flow)
 
 
-# Chapter 5
+# Chapter 5 - Visual With Morph
 ## Smalltalk Design
 1. Morphic concept
 
@@ -125,7 +125,7 @@ Chapters from former book draft:
 ## Spacewar!
 1. Graphics
 
-# Chapter 6
+# Chapter 6 - Model And View
 ## Smalltalk Design
 1. stuff?
 
@@ -144,7 +144,7 @@ Chapters from former book draft:
 1. [new] Model & view
 
 
-# Chapter 7
+# Chapter 7 - Events
 ## Smalltalk Design
 1. stuff?
 
@@ -164,7 +164,7 @@ Chapters from former book draft:
 1. [new] simulation
 
 
-# Chapter 8
+# Chapter 8 - Process
 ## Smalltalk Design
 1. stuff
 
@@ -184,7 +184,7 @@ Chapters from former book draft:
 1. [new] Interaction
 
 
-# Chapter 9
+# Chapter 9 - Code Management 
 ## Smalltalk Design
 1. stuff
 
