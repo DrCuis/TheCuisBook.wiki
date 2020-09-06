@@ -51,20 +51,21 @@ Chapters from former book draft:
 1. [GS] Transcript. Binary, Unary, Keyword message examples. Basic protocol. Informal.
 
 ## Tools
-1. [GS] Browser. Class and method categories. Exploring a class: definition, comment, instance methods
+1. [GS] Browser. Class and method categories. Exploring a class: definition, comment, instance methods.  Writing code: class.
 
 ## Language
 1. [GS] Binary messages
 1. [GS] Unary messages
 1. [GS] Keyword messages
+1. [GS] Class
 
 ## Spacewar!
-1. [new] Models (design)
+1. [new] Models (classes declaration)
 
 
 # Chapter 3 - Classes
 ## Smalltalk Design
-1. [new] Concepts: Classes, Instance and Class Methods. (already in chap 2)
+1. [new] Concepts: Classes, Instance and Class Methods. (already in chap 2) --> old ch1-1.3.1
 1. [new] Concepts: Message send. Expression evaluation. (already in chap 2)
 
 ## Environment
@@ -73,19 +74,40 @@ Chapters from former book draft:
 ## Class Library
 1. [GS] Numerics (bases, representations)
 1. [GS] String
-1. [GS] Collection basics
+
 
 ## Tools
-1. [GS] Browsers. Exploring a class: class methods, protocol, hierarchy. Writing code: class.
+1. [GS] Browsers. Exploring a class: class methods.
 
 ## Language
 1. [GS] Classes.
 
 ## Spacewar!
-1. Models (class definition)
+1. Models state and behavior (instance and class side)
 
 
-# Chapter 4 - Control Flow Messaging
+# Chapter 4 - Collection
+
+## Smalltalk Design
+1. Collecting and iterating
+
+## Environment
+1. stuff
+
+## Class Library
+1. [GS] Collection basics
+
+## Tools
+1. 1. [GS] Browsers. Exploring a class: protocol, hierarchy.
+
+## Language
+1. Classes state
+
+## Spacewar!
+1. Model state and behavior
+
+
+# Chapter 5 - Control Flow Messaging
 ## Smalltalk Design
 1. [CSS] Concepts: pseudovariables
 
@@ -106,7 +128,7 @@ Chapters from former book draft:
 1. Models (behaviors with control flow)
 
 
-# Chapter 5 - Visual With Morph
+# Chapter 6 - Visual With Morph
 ## Smalltalk Design
 1. Morphic concept
 
@@ -125,7 +147,7 @@ Chapters from former book draft:
 ## Spacewar!
 1. Graphics
 
-# Chapter 6 - Model And View
+# Chapter 7 - Model And View
 ## Smalltalk Design
 1. stuff?
 
@@ -144,7 +166,7 @@ Chapters from former book draft:
 1. [new] Model & view
 
 
-# Chapter 7 - Events
+# Chapter 8 - Events
 ## Smalltalk Design
 1. stuff?
 
@@ -164,7 +186,7 @@ Chapters from former book draft:
 1. [new] simulation
 
 
-# Chapter 8 - Process
+# Chapter 9 - Process
 ## Smalltalk Design
 1. stuff
 
@@ -184,7 +206,7 @@ Chapters from former book draft:
 1. [new] Interaction
 
 
-# Chapter 9 - Code Management 
+# Chapter 10 - Code Management 
 ## Smalltalk Design
 1. stuff
 
