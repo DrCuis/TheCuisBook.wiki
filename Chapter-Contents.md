@@ -83,7 +83,7 @@ Chapters from former book draft:
 1. [GS] Classes.
 
 ## Spacewar!
-1. Models state and behavior (instance and class side)
+1. Models state and behavior (instance side)
 
 
 # Chapter 4 - Collection
@@ -101,7 +101,7 @@ Chapters from former book draft:
 1. 1. [GS] Browsers. Exploring a class: protocol, hierarchy.
 
 ## Language
-1. Classes state
+1. Variable
 
 ## Spacewar!
 1. Model state and behavior
