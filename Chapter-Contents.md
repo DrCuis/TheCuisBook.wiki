@@ -122,6 +122,7 @@ Chapters from former book draft:
 1. [new] Browser. Writing code: method.
 
 ## Language
+1. [CSS] Block
 1. [CSS] Control flow as messages
 
 ## Spacewar!
