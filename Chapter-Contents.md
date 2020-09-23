@@ -134,19 +134,28 @@ Chapters from former book draft:
 1. Morphic concept
 
 ## Environment
-1. [new] Basic morphs. Halos (inspect morph, restart drawing)
+1. Basic morphs (e.g. Ellipse Morph )
+1. Halos (debug->inspect morph, restart drawing)
+1. Halos: resize, pick up a morph & embed it then move
+1. Mouse & keyboard events (outline)
+1. How the UI works.
 
 ## Class Library
 1. Morphic
+1. Explain the Morphic differences between move and pick-up
 
 ## Tools
-1. [new] Browser. Searching: class
+1. Inspector. Edit a morph properties #color:, #borderWidth:, etc. by code
+1. Browser. Searching a class (e.g. EllipseMorph)
 
 ## Language
-1. [new] Precedence
+1. Class categories. Method categories. (Already discussed in previous
+chapters, see of it is still needed)
 
 ## Spacewar!
-1. Graphics
+
+1. Explain how the game play will be designed with Morph and which
+Morph
 
 # Chapter 7 - Model And View
 ## Smalltalk Design
