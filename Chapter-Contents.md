@@ -150,7 +150,7 @@ Chapters from former book draft:
 
 ## Language
 1. Class categories. Method categories. (Already discussed in previous
-chapters, see of it is still needed)
+chapters, we can discuss from the code pov as Juan proposed in Thread page)
 
 ## Spacewar!
 
